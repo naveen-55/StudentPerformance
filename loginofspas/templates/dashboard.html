@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <center><h1>Students’ performance analysis system using cumulative predictor algorithm </h1></center>
+    <center><h1>Dashboard</h1></center>
+    <title>Dashboard</title>
+    <style>    
+form 
+{      width: 500px;      
+margin: auto;      
+padding: 2em;     
+ background-color: lightblue;     
+ border-radius: 1em;    
+}  
+  label {     
+ display: block;      
+margin-bottom: 1em;    
+}    
+input[type="text"], input[type="email"], input[type="password"] 
+{     
+ width: 100%;      
+padding: 0.5em;      
+margin-bottom: 1em;      
+font-size: 1em;     
+ border: 1px solid black;      
+border-radius: 0.25em;   
+ }    
+input[type="submit"] {      
+width: 100%;      
+padding: 1em;     
+ background-color: darkblue;
+color: white;      
+border: none;     
+ border-radius: 0.25em;     
+ cursor: pointer;   
+ }  
+</style>
+
+</head>
+<body>
+
+    <h2>Welcome {{ user.username }} ({{ user.role }})</h2>
+    <a href="/logout">Logout</a>
+    <center><h3>Enter Student Details</h3></center>
+     <center>
+    <form action="/predict" method="post">
+        <input type="text" name="tenth_percent" placeholder="10th %" required><br>
+        <input type="text" name="twelfth_percent" placeholder="12th %" required><br>
+        <input type="text" name="sem1" placeholder="Sem1" required><br>
+        <input type="text" name="sem2" placeholder="Sem2" required><br>
+        <input type="text" name="sem3" placeholder="Sem3" required><br>
+        <input type="text" name="sem4" placeholder="Sem4" required><br>
+        <input type="text" name="sem5" placeholder="Sem5" required><br>
+        <input type="text" name="cgpa" placeholder="CGPA" required><br>
+        <input type="text" name="arrear_history" placeholder="Arrear Count" required><br>
+        <input type="text" name="bec_grade" placeholder="skills tests (1/0)" required><br>
+        <button type="submit">Predict</button></center>
+    </form>
+</body>
+</html>

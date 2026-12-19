@@ -1,0 +1,2 @@
+python StudentPerformance.py
+pause 
